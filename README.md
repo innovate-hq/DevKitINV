@@ -1,8 +1,8 @@
 # DevKitINV
 
-| Processor |
-| Name    | ID |
+| Model  | ID  |
 | ------ | --- |
-| Copper | RBY |
-| Tronic | PRT |
-| Silict | HLX |
+| INTPUR | QWR |
+| COREL  | RBY |
+| SYSLIC | PRT |
+| COMTEC | HLX |
