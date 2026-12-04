@@ -1,6 +1,6 @@
 h1,h2,h3,h4 {
-  font: Arial, Helvetica,sans-serif;
+  font-family: verdana;
 }
 p {
-  font: 15px/1.5 Arial, Helvetica,sans-serif;
+  font-family: verdana;
 }
